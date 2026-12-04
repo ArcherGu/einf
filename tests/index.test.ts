@@ -1,13 +1,15 @@
 import path from 'node:path'
+import process from 'node:process'
 import { execa } from 'execa'
 import { beforeAll, describe, expect, it } from 'vitest'
 
 const mockDir = path.resolve(__dirname, './mock')
+const viteBin = path.resolve(__dirname, '../node_modules/vite/bin/vite.js')
 
 async function run() {
   const { stdout, stderr } = await execa(
-    'npx',
-    ['vite'],
+    process.execPath,
+    [viteBin],
     {
       cwd: mockDir,
     },
