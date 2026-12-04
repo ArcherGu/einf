@@ -1,7 +1,7 @@
 {
   "name": "einf",
   "version": "0.0.0",
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.26.0",
   "description": "A simple electron main process framework",
   "author": "ArcherGu",
   "license": "MIT",
@@ -40,18 +40,18 @@
     "@lightwing/eslint-config": "1.0.160",
     "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
-    "baseline-browser-mapping": "^2.11.34",
-    "electron": "45.2.2",
-    "eslint": "10.14.0",
+    "baseline-browser-mapping": "^2.11.41",
+    "electron": "45.6.0",
+    "eslint": "10.16.0",
     "execa": "10.2.1",
     "lint-staged": "17.6.3",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "simple-git-hooks": "2.14.0",
-    "tsdown": "^0.23.4",
+    "tsdown": "^0.23.8",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.5",
+    "vite": "8.4.1",
     "vite-plugin-doubleshot": "0.0.26",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
