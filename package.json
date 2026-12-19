@@ -41,7 +41,7 @@
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
     "baseline-browser-mapping": "^2.11.41",
-    "electron": "45.7.0",
+    "electron": "45.8.1",
     "eslint": "10.17.0",
     "execa": "10.2.1",
     "lint-staged": "17.7.0",
