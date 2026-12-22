@@ -6,8 +6,13 @@ import { AppController } from './app.controller'
 process.env.ELECTRON_DISABLE_SECURITY_WARNINGS = 'true'
 const isDev = !app.isPackaged
 
+// Run in the background so that local tests never steal focus from the active window
+if (process.platform === 'darwin')
+  app.setActivationPolicy('accessory')
+
 async function createWindow() {
   const win = new BrowserWindow({
+    show: false,
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,
